@@ -98,6 +98,18 @@ projects:
 #           # image:
 #           #   tag: stable
 #     
+#     # Multi-source Applications: set sources (passed through as written) and leave source out.
+#     # sources:
+#     #   - repoURL: https://github.com/upstream/project.git
+#     #     targetRevision: v1.2.3
+#     #     path: helm
+#     #     helm:
+#     #       valueFiles:
+#     #         - $values/{{path}}/values.yaml
+#     #   - repoURL: https://github.com/your-org/your-app.git
+#     #     targetRevision: HEAD
+#     #     ref: values
+#
 #     # Destination configuration
 #     destination:
 #       # Target namespace for the applications
