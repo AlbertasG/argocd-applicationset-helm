@@ -114,6 +114,10 @@ spec:
       {{- end }}
     spec:
       project: {{ $applicationsets.project | default "default" | quote }}
+      {{- if $applicationsets.sources }}
+      sources:
+        {{- toYaml $applicationsets.sources | nindent 8 }}
+      {{- else }}
       source:
         {{- if $applicationsets.source.repoURL }}
         repoURL: {{ $applicationsets.source.repoURL | quote }}
@@ -136,6 +140,7 @@ spec:
             {{ $applicationsets.source.helm.values | indent 12 }}
           {{- end }}
         {{- end }}
+      {{- end }}
       destination:
         server: {{ $applicationsets.destination.server | default "https://kubernetes.default.svc" | quote }}
         namespace: {{ $applicationsets.destination.namespace | default "default" | quote }}
