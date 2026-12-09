@@ -3,6 +3,33 @@ entries:
   argocd-applicationset-helm:
   - annotations:
       artifacthub.io/changes: |
+        - Support multi-source Applications through applicationsets[].sources
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: GitHub
+          url: https://github.com/albertasg/argocd-applicationset-helm
+    apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-09T12:45:12.814745994Z"
+    description: A Helm chart for managing ArgoCD ApplicationSets
+    digest: 361f9ab924d144fa7302e6d98c508829aea6278e0706cc9f5281ec2c97555af4
+    home: https://github.com/albertasg/argocd-applicationset-helm
+    keywords:
+    - argocd
+    - applicationset
+    - gitops
+    maintainers:
+    - email: albertasg@gmail.com
+      name: Albertas Grinkevicius
+    name: argocd-applicationset-helm
+    sources:
+    - https://github.com/albertasg/argocd-applicationset-helm
+    type: application
+    urls:
+    - https://github.com/AlbertasG/argocd-applicationset-helm/releases/download/argocd-applicationset-helm-0.1.27/argocd-applicationset-helm-0.1.27.tgz
+    version: 0.1.27
+  - annotations:
+      artifacthub.io/changes: |
         - Support syncPolicy.retry.refresh passthrough (ArgoCD --sync-retry-refresh)
       artifacthub.io/license: Apache-2.0
       artifacthub.io/links: |
@@ -676,4 +703,4 @@ entries:
     urls:
     - https://github.com/AlbertasG/argocd-applicationset-helm/releases/download/argocd-applicationset-helm-0.1.1/argocd-applicationset-helm-0.1.1.tgz
     version: 0.1.1
-generated: "2026-07-15T12:58:49.590693117Z"
+generated: "2026-12-09T12:45:12.814906835Z"
