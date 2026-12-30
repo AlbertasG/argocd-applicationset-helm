@@ -1,4 +1,6 @@
-
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> Use [`argocd-apps`](https://github.com/argoproj/argo-helm/tree/main/charts/argocd-apps) from the Argo community instead.
 
 # argocd-applicationset-helm
 
